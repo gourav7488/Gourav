@@ -1,23 +1,17 @@
-# Gourav-Cybersecurity-Portfolio 
+# Gourav-Cybersecurity-Portfolio
 
+## Professional Statement
 
-## Professional Statements 
+I am Gourav Kumar, a cybersecurity analyst and consultant specializing in web and API vulnerability assessment and penetration testing (VAPT). I currently work through Orbiqe Technologies Pvt. Ltd. on security assessments for a government client, where I identify, validate, and report vulnerabilities across web applications, APIs, and networks. My work follows the OWASP Top 10 and OWASP API Security Top 10, and I document each finding with CVSS-based risk scoring and clear remediation guidance for both technical and non-technical stakeholders.
 
-I am Gourav Kumar, a cybersecurity enthusiast with a strong passion for penetration testing, bug bounty hunting, and ethical hacking. I possess hands-on experience with industry-standard tools such as Burp Suite, Nmap, ZAP, Metasploit, and other security frameworks, enabling me to identify, analyze, and mitigate a wide range of security vulnerabilities. I actively participate in bug bounty programs on platforms like HackerOne and Bugcrowd, where I have gained practical knowledge by identifying and reporting critical security flaws.  
+My hands-on toolkit includes Burp Suite, OWASP ZAP, Nmap, Metasploit, and Nessus, supported by Python and Bash scripting to automate reconnaissance and testing workflows. I previously worked as a Cyber Security Analyst at Intellipaat, where I strengthened my foundation in security monitoring and vulnerability management.
 
-To continuously sharpen my skills, I engage in solving real-world cybersecurity challenges on platforms such as TryHackMe and Hack The Box, focusing on web application security, privilege escalation, network penetration, and exploitation techniques. I also have a solid foundation in Security Operations Center (SOC) processes, giving me an understanding of incident monitoring, log analysis, and threat detection, making me well-prepared for entry-level SOC roles.  
-
-Currently, I am pursuing a **B.Tech in Computer Science and Engineering** at **Dr. M.G.R. Educational and Research Institute** and simultaneously advancing my cybersecurity knowledge by undertaking specialized training with **Intellipaat in collaboration with IIT Roorkee**. This course has equipped me with a comprehensive understanding of cybersecurity concepts, security frameworks, and hands-on approaches to vulnerability assessments and secure software development practices.  
-
-Additionally, I am working on a **major project titled 'AI-Based Hand Gesture Recognition with Virtual Reality'**, which leverages computer vision and deep learning techniques to replace traditional mouse inputs with hand gestures in VR environments. This project reflects my interest in integrating AI with emerging technologies to develop innovative and secure solutions.  
-
-With a strong focus on secure software development and a deep understanding of cybersecurity principles, I am eager to apply my skills to safeguard applications and infrastructure against evolving cyber threats.
-
-
-
+I hold the Certified Ethical Hacker (CEH v12) and eJPT certifications. I am actively expanding my skills in Android and mobile application penetration testing, using the OWASP MASVS and MASTG frameworks, and I am building experience in static and dynamic application security testing.
 
 ## Objective
-To leverage my expertise in penetration testing, bug bounty hunting, and cybersecurity to identify and mitigate security vulnerabilities in web applications and networks. I aim to apply my knowledge of security frameworks, SOC processes, and secure software development to safeguard systems against evolving cyber threats. Additionally, I am eager to continue enhancing my skills by exploring innovative technologies such as AI and virtual reality to develop advanced cybersecurity solutions.
+
+To apply my expertise in web and API penetration testing, network security assessment, and risk reporting to help organizations find and fix security weaknesses before attackers do. I aim to deepen my work in offensive security, mobile application testing, and secure development practices, and to contribute to security teams that value rigorous, well-documented testing.
+---
 
 
 ### Skills  
